@@ -9,6 +9,7 @@ Docker makes testing existing behavior easier since this library only loads when
 Get a copy of the code directly from the repository and create a branch to do your development work in.
 ```
 git clone git@github.com:giberti/ext-oauth-shim.git
+cd ext-oauth-shim
 git checkout -b my-feature-branch
 ```
 
